@@ -18,7 +18,7 @@
     var themeToggle = document.getElementById('themeToggle');
     var stored = null;
     try { stored = localStorage.getItem('km-theme'); } catch (e) {}
-    var theme = stored || 'dark';
+    var theme = stored || 'light';
     root.setAttribute('data-theme', theme);
 
     function syncThemeMeta() {
