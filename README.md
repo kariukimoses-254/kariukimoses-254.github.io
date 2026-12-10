@@ -10,6 +10,48 @@ GitHub Pages deployment with no build step and no dependencies.
 
 Deployed from the `main` branch via GitHub Pages.
 
+## Project Previews
+
+<table>
+    <tr>
+        <td width="50%" valign="top">
+            <a href="https://kariukimoses-254.github.io/projects/hospital-app/home.html"><img src="assets/images/project-hospital-app.jpg" alt="Lil Mosey Hospital home page with hero banner and department cards"></a><br>
+            <strong>Lil Mosey Hospital</strong><br>
+            Hospital management system with departments, appointments and billing.<br>
+            <a href="https://kariukimoses-254.github.io/case-studies/hospital-app.html">Case study</a>
+        </td>
+        <td width="50%" valign="top">
+            <a href="https://kariukimoses-254.github.io/projects/car-dealers/index.html"><img src="assets/images/project-car-dealers.jpg" alt="Car dealership website home page with search bar and vehicle listings"></a><br>
+            <strong>Car Dealership Website</strong><br>
+            Searchable vehicle listings, financing info and a secure admin panel.<br>
+            <a href="https://kariukimoses-254.github.io/case-studies/car-dealers.html">Case study</a>
+        </td>
+    </tr>
+    <tr>
+        <td width="50%" valign="top">
+            <a href="https://kariukimoses-254.github.io/projects/motorcycle-dealers/home.html"><img src="assets/images/project-motorcycle-dealers.jpg" alt="Motorcycle dealership home page with featured bike and listings"></a><br>
+            <strong>Motorcycle Dealership</strong><br>
+            Featured bikes, listings and a seller flow for trading motorcycles.<br>
+            <a href="https://kariukimoses-254.github.io/case-studies/motorcycle-dealers.html">Case study</a>
+        </td>
+        <td width="50%" valign="top">
+            <a href="https://kariukimoses-254.github.io/projects/phones-laptops/index.html"><img src="assets/images/project-phones-laptops.jpg" alt="Electronics store front page showing phones and laptops for sale"></a><br>
+            <strong>Phones &amp; Laptops Store</strong><br>
+            React storefront for phones and laptops with prices in Kenyan shillings.<br>
+            <a href="https://kariukimoses-254.github.io/case-studies/phones-laptops.html">Case study</a>
+        </td>
+    </tr>
+    <tr>
+        <td width="50%" valign="top">
+            <a href="https://kariukimoses-254.github.io/projects/estate/frontend/index.html"><img src="assets/images/project-estate.jpg" alt="Real estate platform home page with property search and featured listings"></a><br>
+            <strong>Real Estate Platform</strong><br>
+            Property search, listings, agents and dashboards backed by a REST API.<br>
+            <a href="https://kariukimoses-254.github.io/case-studies/estate.html">Case study</a>
+        </td>
+        <td width="50%" valign="top"></td>
+    </tr>
+</table>
+
 ## Pages
 
 The site is a set of linked pages rather than one long scroll. Every page carries the same
